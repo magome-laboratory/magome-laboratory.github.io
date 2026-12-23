@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://magome-laboratory.github.io/radiomics-site/sitemap.xml
